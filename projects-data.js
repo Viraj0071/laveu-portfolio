@@ -34,23 +34,6 @@ window.PROJECTS_DATA = [
     ]
   },
   {
-    id: 'lychee-hotload',
-    title: 'LycheeHotLoad',
-    category: 'mod',
-    categoryLabel: 'Fabric Mod',
-    version: 'v1.0.0 · MC 1.21.11',
-    featured: false,
-    summary:
-      'Runtime addon loader that hot-loads, unloads, and reloads compatible JARs from mods/hotload/ without restarting the Minecraft server or client.',
-    tags: ['Java 21', 'ClassLoaders', 'Fabric API'],
-    command: 'mods/hotload/*.jar -> hot reload at runtime',
-    highlights: [
-      'Cuts plugin/addon iteration loops by swapping JARs live while keeping the world online.',
-      'Built for Fabric Loader >=0.16.0 targeting Minecraft 1.21.11 on Java 21.',
-      'Clean lifecycle isolation for safe unload and reload cycles.'
-    ]
-  },
-  {
     id: 'body-parts',
     title: 'BodyParts',
     category: 'mod',
@@ -58,7 +41,7 @@ window.PROJECTS_DATA = [
     version: 'v1.0.0 · MC 1.21.11',
     featured: true,
     summary:
-      'Eliminating players drops their limbs and organs, hides them from the live player model via client Mixins, and drops their head so teammates can place it to revive them.',
+      'Killing players drops their limbs and organs, hides them from the player model via Mixins, and drops their head so teammates can place it to revive them.',
     tags: ['Mixins', 'Fabric 1.21.11', 'Paper 1.20+', 'Rendering'],
     command: '/bodyparts <status|restore|give>',
     highlights: [
@@ -68,122 +51,37 @@ window.PROJECTS_DATA = [
     ]
   },
   {
-    id: 'lychee-client',
-    title: 'Lychee Client',
-    category: 'client',
-    categoryLabel: 'Desktop & Android',
-    version: 'v1.3.2',
-    featured: true,
-    summary:
-      'Custom Minecraft launcher and client built on Electron with an OTA updater, automatic mod optimizer, Discord Rich Presence, plus a companion Android Pojav/LWJGL port.',
-    tags: ['Electron', 'Node.js', 'OTA Updates', 'Android'],
-    command: 'electron-builder --win | Pojav/LWJGL Android build',
-    highlights: [
-      'Custom launcher engine handling version profiles, mod optimization, and seamless OTA patches.',
-      'Integrated Discord RPC for live activity status while in-game.',
-      'Mobile companion edition built with custom touch controls and Fabric/Forge support.'
-    ]
-  },
-  {
-    id: 'mctiers-bot',
-    title: 'MCTiers Discord Bot',
-    category: 'bot',
-    categoryLabel: 'Discord Bot',
-    version: 'v1.0.0 · discord.js 14',
-    featured: false,
-    summary:
-      'Complete PvP tier-testing Discord bot with automated queues, test tickets, generated result cards, rank role sync, player profiles, and leaderboards.',
-    tags: ['discord.js 14', 'Node.js', 'Slash Commands'],
-    command: 'node deploy-commands.js && node index.js',
-    highlights: [
-      'End-to-end tester workflow: join queue, open ticket, log result, assign tier role automatically.',
-      'Persistent profiles and leaderboard ranking built specifically for competitive Minecraft PvP.',
-      'Includes automated test suite (tests/run-tests.js) and clean slash-command deployment.'
-    ]
-  },
-  {
-    id: 'color-roulette',
-    title: 'Color Roulette',
+    id: 'lychee-hotload',
+    title: 'LycheeHotLoad',
     category: 'mod',
     categoryLabel: 'Fabric Mod',
     version: 'v1.0.0 · MC 1.21.11',
     featured: false,
     summary:
-      'Challenge mod where a random color triggers every 15 seconds. Players get 8 seconds to reach a matching block before the rest of the chunk drops away.',
-    tags: ['Fabric API', 'HUD Sync', 'Events'],
-    command: '15s cycle · 8s countdown · chunk wipe',
+      'Runtime addon loader that hot-loads, unloads, and reloads compatible JARs from mods/hotload/ without restarting Minecraft.',
+    tags: ['Java 21', 'ClassLoaders', 'Fabric API'],
+    command: 'mods/hotload/*.jar -> hot reload at runtime',
     highlights: [
-      'Synchronized server tick timer and client HUD alert for instant readability mid-fight.',
-      'Built for fast-paced YouTube challenges, minigame streams, and SMP events.',
-      'Zero bloat: cleanly split main and client entrypoints on Java 21.'
-    ]
-  },
-  {
-    id: 'keybind-roulette',
-    title: 'Keybind Roulette',
-    category: 'mod',
-    categoryLabel: 'Client Mod',
-    version: 'v1.0.0 · MC 1.21.11',
-    featured: false,
-    summary:
-      'Client-side Mixin challenge mod that forces players every 20 seconds to pick between two random Minecraft keybinds to disable permanently.',
-    tags: ['Client Mixin', 'Java 21', 'UI Overlay'],
-    command: '20s decision prompt · permanent lockout',
-    highlights: [
-      'Direct input interception via Mixins so disabled binds stay reliably locked out.',
-      'High-stakes two-choice UI keeps gameplay tense without cluttering the viewport.',
-      'Lightweight client-only footprint compatible with standard Fabric setups.'
+      'Cuts plugin/addon iteration loops by swapping JARs live while keeping the world online.',
+      'Built for Fabric Loader >=0.16.0 targeting Minecraft 1.21.11 on Java 21.',
+      'Clean lifecycle isolation for safe unload and reload cycles.'
     ]
   },
   {
     id: 'store-delivery-bridge',
     title: 'Automated Store Delivery',
     category: 'plugin',
-    categoryLabel: 'Plugin + API',
+    categoryLabel: 'Paper & Fabric Plugin',
     version: 'v1.1.0',
     featured: false,
     summary:
-      'Full-stack payment verification API paired with both Paper and Fabric delivery bridges to fulfill verified store orders inside Minecraft automatically.',
-    tags: ['Node.js', 'Paper Plugin', 'Fabric Mod', 'HTTP Sync'],
+      'In-game Paper and Fabric delivery bridge that fulfills verified store orders automatically inside Minecraft with admin sync and reload commands.',
+    tags: ['Paper Plugin', 'Fabric Mod', 'HTTP Sync', 'Java 21'],
     command: '/lycheestore <status|sync|reload>',
     highlights: [
-      'Server-to-game polling and verification flow eliminates manual rank/item fulfillment.',
-      'Container-ready Node.js backend (Dockerfile included) with admin sync/reload commands.',
-      'Built to support both Paper 1.20+ networks and Fabric 1.21.11 servers.'
-    ]
-  },
-  {
-    id: 'rcon-discord-bot',
-    title: 'RCON Admin Bot',
-    category: 'bot',
-    categoryLabel: 'Discord Bot',
-    version: 'v1.0.0 · discord.js 14',
-    featured: false,
-    summary:
-      'Direct Discord-to-Minecraft administration bridge using rcon-client to dispatch server commands and monitor status cleanly from Discord.',
-    tags: ['discord.js 14', 'RCON', 'Node.js'],
-    command: 'Discord slash command -> live RCON dispatch',
-    highlights: [
-      'Environment-isolated credentials (.env) for safe staff command execution.',
-      'Real-time RCON integration with zero in-game plugin overhead.',
-      'Deploy-ready script setup for Discloud or any Node.js host.'
-    ]
-  },
-  {
-    id: 'crosspost-studio',
-    title: 'Crosspost Studio',
-    category: 'bot',
-    categoryLabel: 'Web App',
-    version: 'v1.0.0 · Express',
-    featured: false,
-    summary:
-      'Upload-once creator web app built with Express and Google APIs that automates publishing Minecraft shorts and videos to YouTube and Instagram.',
-    tags: ['Node.js', 'Express', 'YouTube API', 'Multer'],
-    command: 'npm start -> web upload dashboard',
-    highlights: [
-      'Single upload pipeline cuts repetitive publishing across short-form platforms.',
-      'Session-protected OAuth integration powered by googleapis.',
-      'Ships cleanly on Node.js hosts with zero external database required.'
+      'Server-to-game order sync eliminates manual rank, key, and item fulfillment.',
+      'Built to support both Paper 1.20+ networks and Fabric 1.21.11 servers.',
+      'Admin-gated status, manual sync, and config reload commands.'
     ]
   },
   {
@@ -201,6 +99,74 @@ window.PROJECTS_DATA = [
       'Locked, cleanly structured menu configs engineered for fast server-side reloads.',
       'Consistent lore formatting, permission checks, and action chaining.',
       'Paired with Survival scoreboard, tablist, and spawn command workflows.'
+    ]
+  },
+  {
+    id: 'color-roulette',
+    title: 'Color Roulette',
+    category: 'mod',
+    categoryLabel: 'Fabric Mod',
+    version: 'v1.0.0 · MC 1.21.11',
+    featured: false,
+    summary:
+      'Challenge mod where a random color triggers every 15 seconds. Players get 8 seconds to reach a matching block before the rest of the chunk drops away.',
+    tags: ['Fabric API', 'HUD Sync', 'Events'],
+    command: '15s cycle · 8s countdown · chunk wipe',
+    highlights: [
+      'Synchronized server tick timer and client HUD alert for instant readability mid-fight.',
+      'Built for fast-paced SMP events, minigames, and creator challenges.',
+      'Cleanly split main and client entrypoints on Java 21.'
+    ]
+  },
+  {
+    id: 'keybind-roulette',
+    title: 'Keybind Roulette',
+    category: 'mod',
+    categoryLabel: 'Fabric Mod',
+    version: 'v1.0.0 · MC 1.21.11',
+    featured: false,
+    summary:
+      'Client-side Mixin challenge mod that forces players every 20 seconds to pick between two random Minecraft keybinds to disable permanently.',
+    tags: ['Client Mixin', 'Java 21', 'UI Overlay'],
+    command: '20s decision prompt · permanent lockout',
+    highlights: [
+      'Direct input interception via Mixins so disabled binds stay reliably locked out.',
+      'High-stakes two-choice UI keeps gameplay tense without cluttering the viewport.',
+      'Lightweight footprint compatible with standard Fabric setups.'
+    ]
+  },
+  {
+    id: 'mctiers-bot',
+    title: 'MCTiers Discord Bot',
+    category: 'bot',
+    categoryLabel: 'MC Discord Bot',
+    version: 'v1.0.0 · discord.js 14',
+    featured: false,
+    summary:
+      'Complete Minecraft PvP tier-testing Discord bot with automated queues, test tickets, generated result cards, rank role sync, player profiles, and leaderboards.',
+    tags: ['PvP Tierlist', 'discord.js 14', 'Slash Commands'],
+    command: 'node deploy-commands.js && node index.js',
+    highlights: [
+      'End-to-end tester workflow: join queue, open ticket, log result, assign tier role automatically.',
+      'Persistent profiles and leaderboard ranking built specifically for competitive Minecraft PvP.',
+      'Includes automated test suite (tests/run-tests.js) and clean slash-command deployment.'
+    ]
+  },
+  {
+    id: 'rcon-discord-bot',
+    title: 'RCON Admin Bot',
+    category: 'bot',
+    categoryLabel: 'MC Discord Bot',
+    version: 'v1.0.0 · discord.js 14',
+    featured: false,
+    summary:
+      'Direct Discord-to-Minecraft administration bridge using rcon-client to dispatch server commands and monitor status cleanly from Discord.',
+    tags: ['RCON', 'discord.js 14', 'Server Admin'],
+    command: 'Discord slash command -> live RCON dispatch',
+    highlights: [
+      'Environment-isolated credentials (.env) for safe staff command execution.',
+      'Real-time RCON integration with zero in-game plugin overhead.',
+      'Built for fast staff moderation and console access on live Minecraft servers.'
     ]
   }
 ];

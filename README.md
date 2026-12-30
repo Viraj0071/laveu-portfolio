@@ -1,6 +1,6 @@
 # Laveu_ — Minecraft Developer Portfolio
 
-Personal portfolio for **Laveu_** (`laveu_` on Discord) — Minecraft Java developer building Fabric 1.21.11 mods, Paper/Spigot plugins, Discord bots, custom launchers, and Blockbench 3D cosmetics.
+Personal portfolio for **Laveu_** (`laveu_` on Discord) — Minecraft developer making professional Paper, Spigot & Purpur plugins, Fabric 1.21.11 mods, Minecraft Discord bots, server GUI setups, and Blockbench 3D cosmetics.
 
 ## Pages
 

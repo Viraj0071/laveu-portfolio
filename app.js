@@ -167,7 +167,10 @@
     );
     reveals.forEach((el) => io.observe(el));
     window.addEventListener('scroll', revealVisibleAboveFold, { passive: true });
+    window.addEventListener('hashchange', () => setTimeout(revealVisibleAboveFold, 120));
+    window.addEventListener('load', revealVisibleAboveFold);
     revealVisibleAboveFold();
+    setTimeout(revealVisibleAboveFold, 250);
   } else {
     reveals.forEach((el) => el.classList.add('is-in'));
   }
@@ -234,8 +237,7 @@
   function catClass(cat) {
     if (cat === 'mod') return 'cat-mod';
     if (cat === 'plugin') return 'cat-plugin';
-    if (cat === 'bot') return 'cat-bot';
-    return 'cat-client';
+    return 'cat-bot';
   }
 
   function renderProjects(filter = 'all') {
@@ -355,8 +357,8 @@
       { cls: 'is-muted', text: 'Drag inside the 3D Studio above to spin real geometry.' }
     ],
     hire: [
-      { cls: 'is-amber', text: '[Open for Work] Custom Minecraft Plugins, Fabric Mods, Bots & Cosmetics' },
-      { cls: '', text: 'Fastest way to reach Laveu_: DM @laveu_ on Discord with your server version & scope.' }
+      { cls: 'is-amber', text: '[Open for Work] Professional Minecraft Plugins, Fabric Mods, MC Bots & 3D Cosmetics' },
+      { cls: '', text: 'Fastest way to reach Laveu_: DM @laveu_ on Discord with your Paper/Fabric version & plugin spec.' }
     ]
   };
 

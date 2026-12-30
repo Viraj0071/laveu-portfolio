@@ -859,12 +859,6 @@ p {
   border-color: rgba(167, 139, 250, 0.22);
 }
 
-.cat-client {
-  background: var(--amber-soft);
-  color: var(--amber);
-  border-color: rgba(245, 158, 11, 0.25);
-}
-
 .project-ver {
   font-family: var(--font-mono);
   font-size: 0.74rem;
