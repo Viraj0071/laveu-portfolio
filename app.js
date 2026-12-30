@@ -295,7 +295,7 @@
           </div>
           <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;">
             <button type="button" class="btn btn-primary btn-sm" data-close-modal>Done</button>
-            <a href="experience.html" class="btn btn-secondary btn-sm">View Experience Proof</a>
+            <a href="experience/" class="btn btn-secondary btn-sm">View Experience Proof</a>
           </div>
         </div>
       `);
@@ -334,7 +334,7 @@
     experience: [
       { cls: 'is-accent', text: '[Experience] LycheeMC — Developer' },
       { cls: '', text: 'Working since: 30 August 2026 – Present (' + computeTenure() + ')' },
-      { cls: 'is-muted', text: 'Server IP intentionally hidden. Open experience.html to view redacted proof.' }
+      { cls: 'is-muted', text: 'Server IP intentionally hidden. Open /experience to view redacted proof.' }
     ],
     discord: [
       { cls: 'is-accent', text: 'Discord: Laveu! (@laveu_)' },

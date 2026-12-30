@@ -4,8 +4,8 @@ Personal portfolio for **Laveu_** (`laveu_` on Discord) — Minecraft developer 
 
 ## Pages
 
-- `index.html` — Main portfolio showcasing shipped mods, plugins, bots, interactive 3D Blockbench cosmetic viewer, live dev command console, and commission info.
-- `experience.html` — Dedicated Experience & Proof page listing **LycheeMC** (Developer, working since **30 August 2026**) with IP-redacted in-game developer proof and Discord identity verification.
+- `index.html` — Main portfolio showcasing shipped Minecraft plugins, Fabric mods, MC Discord bots, interactive 3D Blockbench cosmetic viewer, live dev command console, and commission info.
+- `experience/index.html` (`/experience`) — Dedicated Experience & Proof page listing **LycheeMC** (Developer, working since **30 August 2026**) with IP-redacted in-game developer proof and Discord identity verification.
 
 ## Notes
 
